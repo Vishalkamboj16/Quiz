@@ -1,0 +1,16 @@
+{
+  "name": "quizautomation",
+  "version": "1.0.0",
+  "main": "test.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chromedriver": "^143.0.4",
+    "selenium-webdriver": "^4.39.0"
+  }
+}
